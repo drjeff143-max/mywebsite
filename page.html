@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenhill High School</title>
+  <style>
+    /* Reset and general styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e8b57; /* Greenhill theme color */
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4f8d4;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    #home {
+      background: url('https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background-attachment: fixed;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      background: rgba(0, 0, 0, 0.5);
+      display: inline-block;
+      padding: 15px 25px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #2e8b57;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Contact */
+    #contact {
+      background-color: #f4f4f4;
+    }
+
+    .contact-info {
+      text-align: center;
+      line-height: 2;
+    }
+
+    footer {
+      background: #2e8b57;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#academics">Academics</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Welcome to Greenhill High School</h1>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="content">
+      <p>
+        Greenhill High School is committed to academic excellence and holistic education.
+        We nurture young minds to become responsible global citizens through creativity,
+        discipline, and integrity.
+      </p>
+    </div>
+  </section>
+
+  <section id="academics">
+    <h2>Academics</h2>
+    <div class="content">
+      <p>
+        Our academic programs are designed to foster intellectual curiosity and a love of learning.
+        We offer a balanced curriculum across Science, Arts, and Humanities — supported by
+        state-of-the-art laboratories and a rich library.
+      </p>
+    </div>
+  </section>
+
+  <section id="admissions">
+    <h2>Admissions</h2>
+    <div class="content">
+      <p>
+        Admissions for the new academic year are now open!  
+        Join our community of learners dedicated to excellence.  
+        For inquiries, contact our admissions office or visit the school campus.
+      </p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=600&q=60" alt="Classroom">
+      <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=60" alt="Library">
+      <img src="https://images.unsplash.com/photo-1529078155058-5d716f45d604?auto=format&fit=crop&w=600&q=60" alt="Students">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=60" alt="School Building">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Location</h2>
+    <div class="contact-info">
+      <p><strong>Address:</strong> 123 Greenhill Avenue, Springfield</p>
+      <p><strong>Phone:</strong> +1 (555) 234-5678</p>
+      <p><strong>Email:</strong> info@greenhillhigh.edu</p>
+      <p><strong>Hours:</strong> Mon–Fri, 8:00 AM – 4:00 PM</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Greenhill High School. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
